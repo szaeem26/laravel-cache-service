@@ -1,0 +1,34 @@
+{
+    "name": "szaeem26/laravel-cache-service",
+    "description": "A Laravel package for Redis-based caching with versioning and tagging support.",
+    "type": "library",
+    "require": {
+        "php": "^7.1.3|^8.0",
+        "illuminate/support": "^5.8|^7.0|^8.0|^9.0|^10.0",
+        "predis/predis": "^1.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "LaravelCacheService\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LaravelCacheService\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Shaheer Zaeem",
+            "email": "s.zaeem@mythod.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": []
+        }
+    }
+}
